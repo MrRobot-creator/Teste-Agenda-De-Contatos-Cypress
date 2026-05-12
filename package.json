@@ -1,5 +1,5 @@
 {
-  "name": "testes-cypress",
+  "name": "teste-agenda-de-contatos-cypress",
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
@@ -7,11 +7,19 @@
     "cypress": "cypress",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MrRobot-creator/Teste-Agenda-De-Contatos-Cypress.git"
+  },
   "keywords": [],
   "author": "",
   "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/MrRobot-creator/Teste-Agenda-De-Contatos-Cypress/issues"
+  },
+  "homepage": "https://github.com/MrRobot-creator/Teste-Agenda-De-Contatos-Cypress#readme",
   "devDependencies": {
-    "cypress": "^12.6.0",
-    "mochawesome": "^7.1.3"
+    "cypress": "^12.6.0"
   }
 }

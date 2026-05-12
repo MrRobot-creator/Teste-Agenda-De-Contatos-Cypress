@@ -1,17 +1,12 @@
-const { defineConfig } = require("cypress");
+const { defineConfig } = require('cypress');
 
 module.exports = defineConfig({
   e2e: {
+    baseUrl: 'https://ebac-agenda-contatos-tan.vercel.app',
     setupNodeEvents(on, config) {
-      // implemente os ouvintes de eventos do node aqui, se necessário
+      // implement node event listeners here
     },
-  },
-  reporter: "mochawesome",
-  reporterOptions: {
-    reportDir: "cypress/relatorio",
-    overwrite: true,
-    html: true,
-    json: false,
-    timestamp: "ddmmyyyy_HHMMss",
+    viewportWidth: 1280,
+    viewportHeight: 720,
   },
 });
